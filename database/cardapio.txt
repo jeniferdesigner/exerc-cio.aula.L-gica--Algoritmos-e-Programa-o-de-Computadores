@@ -1,0 +1,2 @@
+1;Cafe;cafe;3,00 
+2;Bolo de cenoura com chocolate;: cenoura, ovos, açucar, óleo, farinha;20,00

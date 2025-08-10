@@ -1,0 +1,22 @@
+import functions
+
+print( 'Coffee Shops Tia Rosa'  )
+#print é uma função que vai exibir na tela no python
+
+
+
+cliente = str( input('Para começar, informe se você já é cliente ou não: [S/N] '))
+#cliente aqui acima é uma variável
+
+
+#if e elif são uma condição
+if cliente == 's':
+    print('é cliente')
+
+elif cliente == 'n':
+    print('vamos realizar um cadastro rápido')
+    clienteNome = str(input('Informe seu nome:'))
+    clienteCpf = int (input('Informe seu cpf:'))
+# o . é para concatenar ( juntar valores em uma única variável ).
+    functions.gravarCliente(clienteNome, clienteCpf)
+
